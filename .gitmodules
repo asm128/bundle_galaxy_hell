@@ -1,6 +1,7 @@
 [submodule "zlib"]
 	path = zlib
 	url = https://github.com/asm128/zlib
+	branch = recovery/2026-08-31
 [submodule "gpk"]
 	path = gpk
 	url = https://github.com/asm128/gpk
