@@ -16,4 +16,4 @@
 [submodule "gpk_samples"]
 	path = gpk_samples
 	url = https://github.com/asm128/gpk_samples.git
-	branch = recovery/2026-12-25
+	branch = X_Mass_torture
