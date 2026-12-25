@@ -1,18 +1,19 @@
 [submodule "zlib"]
 	path = zlib
 	url = https://github.com/asm128/zlib
+	branch = recovery/2026-12-25
 [submodule "gpk"]
 	path = gpk
 	url = https://github.com/asm128/gpk
-	branch = recovery/2026-08-31
+	branch = recovery/2026-12-25
 [submodule "gpk_games"]
 	path = gpk_games
 	url = https://github.com/asm128/gpk_games
-	branch = recovery/2026-08-31
+	branch = recovery/2026-12-25
 [submodule "gpk_data"]
 	path = gpk_data
 	url = https://github.com/asm128/gpk_data
 [submodule "gpk_samples"]
 	path = gpk_samples
 	url = https://github.com/asm128/gpk_samples.git
-	branch = recovery/2026-08-31
+	branch = recovery/2026-12-25
