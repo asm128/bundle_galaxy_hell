@@ -1,10 +1,10 @@
 @echo off
 
 REM Array of repositories
-set "gpk_games_repos=gpk zlib gpk_games"
+set "repos=gpk zlib"
 
 REM Loop through each repository
-for %%i in (%gpk_games_repos%) do (
+for %%i in (%repos%) do (
     cd %%i
     git checkout master
     git pull

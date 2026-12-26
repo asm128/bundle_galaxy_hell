@@ -6,10 +6,6 @@
 	path = gpk
 	url = https://github.com/asm128/gpk
 	branch = X_Mass_torture
-[submodule "gpk_games"]
-	path = gpk_games
-	url = https://github.com/asm128/gpk_games
-	branch = X_Mass_torture
 [submodule "gpk_data"]
 	path = gpk_data
 	url = https://github.com/asm128/gpk_data
