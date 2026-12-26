@@ -1,7 +1,7 @@
 @echo off
 
 REM Array of repositories
-set "repos=gpk zlib"
+set "repos=gpk"
 
 REM Loop through each repository
 for %%i in (%repos%) do (

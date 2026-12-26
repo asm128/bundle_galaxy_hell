@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Array of repositories
-repos=("gpk" "zlib")
+repos=("gpk")
 
 # Loop through each repository
 for repo in "${repos[@]}"
