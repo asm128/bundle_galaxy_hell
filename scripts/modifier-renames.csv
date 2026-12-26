@@ -1,0 +1,61 @@
+Old,New,Kind
+error_t,err_t,Type
+typedef,tydf,Modifier
+const,cnst,Modifier
+volatile,vltl,Modifier
+noexcept,nxpt,Modifier
+static,sttc,Modifier
+inline,inln,Modifier
+constexpr,cxpr,Modifier
+[[nodiscard]],ndsc,Modifier
+return,rtrn,Modifier
+default,dflt,Modifier
+operator,oper,Modifier
+signed,sgnd,Modifier
+unsigned,unsd,Modifier
+using,usng,Modifier
+namespace,nmsp,Modifier
+struct,stct,Modifier
+class,clss,Modifier
+public,pblc,Modifier
+protected,prtc,Modifier
+private,prvt,Modifier
+typedef const,tdcs,Modifier
+typedef volatile,tdvl,Modifier
+const volatile,csvl,Modifier
+typedef const volatile,tdcv,Modifier
+const noexcept,csnx,Modifier
+static const,stcs,Modifier
+static volatile,stvl,Modifier
+static inline,stin,Modifier
+static constexpr,stxp,Modifier
+inline constexpr,inxp,Modifier
+static inline constexpr,sinx,Modifier
+[[nodiscard]] const,ndcs,Modifier
+[[nodiscard]] static,ndst,Modifier
+[[nodiscard]] inline,ndin,Modifier
+[[nodiscard]] static inline,ndsi,Modifier
+[[nodiscard]] constexpr,ndxp,Modifier
+[[nodiscard]] static constexpr,ndsx,Modifier
+[[nodiscard]] inline constexpr,ndix,Modifier
+[[nodiscard]] static inline constexpr,nsix,Modifier
+using namespace,usns,Modifier
+cnstnxpt,csnx,Legacy
+cnstvltl,csvl,Legacy
+unsgnd,unsd,Legacy
+operatr,oper,Legacy
+cnstxpr,cxpr,Legacy
+inlcxpr,inxp,Legacy
+stacxpr,stxp,Legacy
+stainli,stin,Legacy
+stincxp,sinx,Legacy
+prtctd,prtc,Legacy
+privte,prvt,Legacy
+nodscrd,ndsc,Legacy
+ndsttic,ndst,Legacy
+ndinlne,ndin,Legacy
+ndcnxpr,ndxp,Legacy
+ndstain,ndsi,Legacy
+ndstcxp,ndsx,Legacy
+ndincxp,ndix,Legacy
+ndstinx,nsix,Legacy
